@@ -261,12 +261,6 @@
         "com.unity.ai.navigation": "1.1.5"
       }
     },
-    "la.niri.playercounter": {
-      "version": "file:la.niri.playercounter",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
     "la.niri.videoplayer": {
       "version": "file:la.niri.videoplayer",
       "depth": 0,
