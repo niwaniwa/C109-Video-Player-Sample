@@ -1,0 +1,15 @@
+{
+  "name": "la.niri.kinel.hanson",
+  "rootNamespace": "",
+  "references": [
+    "Kinel.VideoPlayer.V3.Udon",
+    "Kinel.VideoPlayer.V3.Scripts.Attribute",
+    "UdonSharp.Runtime",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "VRC.SDKBase",
+    "VRC.SDK3",
+    "VRC.Udon"
+  ],
+  "autoReferenced": false
+}

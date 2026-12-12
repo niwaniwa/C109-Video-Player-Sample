@@ -1,0 +1,17 @@
+{
+    "name": "C109.SketchEditor",
+    "references": [
+        "la.niri.kinel.hanson",
+        "Kinel.VideoPlayer.V3.Udon",
+        "UdonSharp.Editor",
+        "UdonSharp.Runtime",
+        "VRC.SDKBase",
+        "VRC.SDK3",
+        "VRC.Udon",
+        "VRC.Udon.Editor",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}
